@@ -1,17 +1,27 @@
-# Heading 1
+# Table of Contents
+1. [Basic requirements](#basic-requirements)
+2. [Set-up](#Set-up)
+3. [Troubleshooting & FAQ](#troubleshooting--faq)
+4. [Table](#Table)
 
-test gaga 
-| cc | ccv | vvvv |---
+
+# Basic requirements 
+
+"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+
+# Set-up
+"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+
+
+# Troubleshooting & FAQ
+"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+
+
+# Table
+| A| B| C| D
 ---|---|---|---
-|# Information type|Description|
----|---|---
----|---|---
-
-## Heading 2
-
-### Heading 3
-
-#### Heading 4
+|1|2|3|4
 
 
-Welcome to the portfolio wiki!
+
+Contact me: tmj231@gmail.com
