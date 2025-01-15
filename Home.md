@@ -3,7 +3,8 @@
 2. [Set-up](#Set-up)
 3. [Troubleshooting & FAQ](#troubleshooting--faq)
 4. [Table](#Table)
-
+5. [Image](#Image)
+6. [Video](#Video)
 
 # Basic requirements 
 
@@ -22,6 +23,15 @@
 ---|---|---|---
 |1|2|3|4
 
+# Image
+![Picture of a phone](https://github.com/trojan231/portfolio/blob/main/Zrzut%20ekranu%202025-01-15%20190202.png?raw=true)
 
+
+# Video
+<div align="left">
+   <a href="https://www.youtube.com/watch?v=DRruzeLwB-o">
+      <img src="https://img.youtube.com/vi/DRruzeLwB-o/0.jpg" style="width:100%;">
+   </a>
+</div>
 
 Contact me: tmj231@gmail.com
