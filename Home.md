@@ -22,7 +22,8 @@
 | A| B| C| D
 ---|---|---|---
 |1|2|3|4
-
+|5|6|7|8
+|9|10|11|12
 # Image
 ![Picture of a phone](https://github.com/trojan231/portfolio/blob/main/Zrzut%20ekranu%202025-01-15%20190202.png?raw=true)
 
